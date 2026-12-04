@@ -1,6 +1,6 @@
 <div align="center">
 
-# Conceptual Editorial Art
+# Article to Art
 
 **From what an article *says* to what an image *means*.**
 
@@ -124,22 +124,22 @@ The skill includes a flexible visual vocabulary, not a one-size-fits-all templat
 | **I** | Material & Print Assemblage | **J** | Visual Duality & Spatial Metaphor |
 
 
-A new article normally receives three **different primary approaches** chosen from A–J, each with at most one supporting influence. The complete decision rules, negative constraints, quality checks, and prompt construction logic are in [`SKILL.md`](skills/cea/SKILL.md).
+A new article normally receives three **different primary approaches** chosen from A–J, each with at most one supporting influence. The complete decision rules, negative constraints, quality checks, and prompt construction logic are in [`SKILL.md`](skills/a2a/SKILL.md).
 
 ## Quick start
 
 Install this repository into an Agent Skills-compatible environment (for example, a compatible Claude Code or Codex setup):
 
 ```bash
-npx skills add stlin256/conceptual-editorial-art
+npx skills add stlin256/article-to-art
 ```
 
-Or copy the `skills/cea` folder into your agent's skills directory.
+Or copy the `skills/a2a` folder into your agent's skills directory.
 
-In Codex, invoke the installed skill with `$cea`:
+In Codex, invoke the installed skill with `$a2a`:
 
 ```text
-$cea Illustrate the following article.
+$a2a Illustrate the following article.
 Generate at least three independent 16:9 images in different styles,
 with no text inside the images. [Paste your article here]
 ```
@@ -163,7 +163,7 @@ with no text inside the images. [Paste your article here]
 
 ```text
 .
-├── skills/cea/SKILL.md      # Full Agent Skill and A–J art direction library
+├── skills/a2a/SKILL.md      # Full Agent Skill and A–J art direction library
 ├── README.md                # English (default)
 ├── README.zh-CN.md          # 简体中文
 ├── LICENSE                  # MIT

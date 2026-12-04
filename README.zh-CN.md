@@ -1,6 +1,6 @@
 <div align="center">
 
-# Conceptual Editorial Art
+# Article to Art
 
 **从文章所表达的思想，转化为画面能够传达的意义。**
 
@@ -122,22 +122,22 @@
 | **I** | 实体材料与印刷拼贴 | **J** | 双重视觉与空间隐喻 |
 
 
-对同一篇文章，默认从 A–J 中挑选至少三种**不同主风格**；每张图最多再引入一种辅助风格。详见 [`SKILL.md`](skills/cea/SKILL.md)，其中包含完整风格库、提示词组装规则、约束条件和质量检查。
+对同一篇文章，默认从 A–J 中挑选至少三种**不同主风格**；每张图最多再引入一种辅助风格。详见 [`SKILL.md`](skills/a2a/SKILL.md)，其中包含完整风格库、提示词组装规则、约束条件和质量检查。
 
 ## 快速开始
 
 在支持 Agent Skills 的环境中安装（例如兼容的 Claude Code / Codex 工作流）：
 
 ```bash
-npx skills add stlin256/conceptual-editorial-art
+npx skills add stlin256/article-to-art
 ```
 
-也可以将仓库中的 `skills/cea` 文件夹复制到所用 Agent 的 Skills 目录。
+也可以将仓库中的 `skills/a2a` 文件夹复制到所用 Agent 的 Skills 目录。
 
-安装后，在 Codex 中用 `$cea` 调用：
+安装后，在 Codex 中用 `$a2a` 调用：
 
 ```text
-$cea 给下面的文章配图。
+$a2a 给下面的文章配图。
 至少生成 3 张不同风格的独立 16:9 插图，图内不要文字。
 [粘贴文章]
 ```
@@ -161,7 +161,7 @@ $cea 给下面的文章配图。
 
 ```text
 .
-├── skills/cea/SKILL.md      # 完整 Skill 与 A–J 风格库
+├── skills/a2a/SKILL.md      # 完整 Skill 与 A–J 风格库
 ├── README.md                # 英文（默认）
 ├── README.zh-CN.md          # 简体中文
 ├── LICENSE                  # MIT
