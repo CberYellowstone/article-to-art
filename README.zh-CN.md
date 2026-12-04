@@ -122,7 +122,7 @@
 | **I** | 实体材料与印刷拼贴 | **J** | 双重视觉与空间隐喻 |
 
 
-对同一篇文章，默认从 A–J 中挑选至少三种**不同主风格**；每张图最多再引入一种辅助风格。详见 [`SKILL.md`](SKILL.md)，其中包含完整风格库、提示词组装规则、约束条件和质量检查。
+对同一篇文章，默认从 A–J 中挑选至少三种**不同主风格**；每张图最多再引入一种辅助风格。详见 [`SKILL.md`](skills/cea/SKILL.md)，其中包含完整风格库、提示词组装规则、约束条件和质量检查。
 
 ## 快速开始
 
@@ -132,12 +132,12 @@
 npx skills add stlin256/conceptual-editorial-art
 ```
 
-也可以将仓库中的 `SKILL.md` 放入所用 Agent 的 Skills 目录。
+也可以将仓库中的 `skills/cea` 文件夹复制到所用 Agent 的 Skills 目录。
 
-之后直接输入：
+安装后，在 Codex 中用 `$cea` 调用：
 
 ```text
-用 Conceptual Editorial Art 给下面的文章配图。
+$cea 给下面的文章配图。
 至少生成 3 张不同风格的独立 16:9 插图，图内不要文字。
 [粘贴文章]
 ```
@@ -161,7 +161,7 @@ npx skills add stlin256/conceptual-editorial-art
 
 ```text
 .
-├── SKILL.md                 # 完整 Skill 与 A–J 风格库
+├── skills/cea/SKILL.md      # 完整 Skill 与 A–J 风格库
 ├── README.md                # 英文（默认）
 ├── README.zh-CN.md          # 简体中文
 ├── LICENSE                  # MIT

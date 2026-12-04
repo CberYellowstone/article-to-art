@@ -1,5 +1,5 @@
 ---
-name: conceptual-editorial-art
+name: cea
 description: Turn an article, research paper, technical blog post, or other source material into an original conceptual mixed-media editorial illustration. Automatically extract the central idea, invent a relevant visual metaphor, select a suitable visual approach from ten styles, and generate at least three separate finished images in demonstrably different visual styles for user selection when an image-generation tool is available. Use when the user asks for Anthropic Research-inspired editorial art, article illustrations, research covers, conceptual mixed-media collage, photo-illustration hybrid, or graphic intervention.
 ---
 

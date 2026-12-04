@@ -124,7 +124,7 @@ The skill includes a flexible visual vocabulary, not a one-size-fits-all templat
 | **I** | Material & Print Assemblage | **J** | Visual Duality & Spatial Metaphor |
 
 
-A new article normally receives three **different primary approaches** chosen from A–J, each with at most one supporting influence. The complete decision rules, negative constraints, quality checks, and prompt construction logic are in [`SKILL.md`](SKILL.md).
+A new article normally receives three **different primary approaches** chosen from A–J, each with at most one supporting influence. The complete decision rules, negative constraints, quality checks, and prompt construction logic are in [`SKILL.md`](skills/cea/SKILL.md).
 
 ## Quick start
 
@@ -134,12 +134,12 @@ Install this repository into an Agent Skills-compatible environment (for example
 npx skills add stlin256/conceptual-editorial-art
 ```
 
-Or place the repository's `SKILL.md` into the skills directory used by your agent.
+Or copy the `skills/cea` folder into your agent's skills directory.
 
-Then ask:
+In Codex, invoke the installed skill with `$cea`:
 
 ```text
-Use Conceptual Editorial Art to illustrate the following article.
+$cea Illustrate the following article.
 Generate at least three independent 16:9 images in different styles,
 with no text inside the images. [Paste your article here]
 ```
@@ -163,7 +163,7 @@ with no text inside the images. [Paste your article here]
 
 ```text
 .
-├── SKILL.md                 # Full Agent Skill and A–J art direction library
+├── skills/cea/SKILL.md      # Full Agent Skill and A–J art direction library
 ├── README.md                # English (default)
 ├── README.zh-CN.md          # 简体中文
 ├── LICENSE                  # MIT
