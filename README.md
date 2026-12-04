@@ -22,7 +22,7 @@
 
 Technical writing has ideas that resist literal depiction: a model drifts under a different seed, a boundary is crossed without being seen, a group of agents becomes a coordinated system. This skill starts with the **argument**, finds a **visual metaphor**, and chooses materials capable of expressing that relationship.
 
-It is inspired by the range of conceptual editorial approaches found in contemporary research publishing, including Anthropic Research's use of photography, drawing, geometry, texture, and collage. **It is an independent community project, not an official Anthropic skill or an Anthropic brand asset.**
+It is inspired by the range of conceptual editorial approaches found in contemporary research publishing, including photography, drawing, geometry, texture, and collage.
 
 ### How it works
 
@@ -173,6 +173,6 @@ with no text inside the images. [Paste your article here]
 
 ## Credits & license
 
-Made as an independent, reusable art-direction workflow for research and technical publishing. The included images are example artworks supplied for this project; the style references do not imply any endorsement by Anthropic.
+Made as an independent, reusable art-direction workflow for research and technical publishing. We generated all seven example illustrations with ChatGPT.
 
 Released under the **MIT License**. See [LICENSE](LICENSE).
