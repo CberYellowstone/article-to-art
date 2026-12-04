@@ -1,0 +1,22 @@
+{
+  "repository_name": "conceptual-editorial-art",
+  "suggested_owner": "stlin256",
+  "visibility": "public",
+  "default_branch": "main",
+  "description": "A meaning-first Agent Skill that turns articles into 3 distinct conceptual editorial illustrations through mixed media and visual metaphors.",
+  "topics": [
+    "agent-skills",
+    "editorial-art",
+    "art-direction",
+    "conceptual-illustration",
+    "mixed-media",
+    "ai-art",
+    "research-visualization",
+    "prompt-engineering",
+    "claude-code",
+    "codex"
+  ],
+  "license": "MIT",
+  "default_readme": "README.md",
+  "localized_readme": "README.zh-CN.md"
+}
