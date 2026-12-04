@@ -124,27 +124,27 @@ The skill includes a flexible visual vocabulary, not a one-size-fits-all templat
 | **I** | Material & Print Assemblage | **J** | Visual Duality & Spatial Metaphor |
 
 
-A new article normally receives three **different primary approaches** chosen from A–J, each with at most one supporting influence. The complete decision rules, negative constraints, quality checks, and prompt construction logic are in [`SKILL.md`](skills/a2a/SKILL.md).
+A new article normally receives three **different primary approaches** chosen from A–J, each with at most one supporting influence. The core workflow is in [`SKILL.md`](skills/article-to-art/SKILL.md), with detailed art directions, production guidance, and quality checks in linked references.
 
 ## Quick start
 
 Install this repository into an Agent Skills-compatible environment (for example, a compatible Claude Code or Codex setup):
 
 ```bash
-npx skills add stlin256/article-to-art
+npx skills add CberYellowstone/article-to-art
 ```
 
-Or copy the `skills/a2a` folder into your agent's skills directory.
+Or copy the `skills/article-to-art` folder into your agent's skills directory.
 
-In Codex, invoke the installed skill with `$a2a`:
+In Codex, invoke the installed skill with `$article-to-art`:
 
 ```text
-$a2a Illustrate the following article.
+$article-to-art Illustrate the following article.
 Generate at least three independent 16:9 images in different styles,
 with no text inside the images. [Paste your article here]
 ```
 
-**Image generation requires an image-capable agent or connected image tool.** If unavailable, the skill returns at least three production-ready prompts rather than pretending images were created.
+**Image generation requires an image-capable agent or connected image tool.** If unavailable, the skill returns production-ready prompts for the requested number of concepts and states that no images were generated.
 
 ## Default behavior
 
@@ -163,7 +163,7 @@ with no text inside the images. [Paste your article here]
 
 ```text
 .
-├── skills/a2a/SKILL.md      # Full Agent Skill and A–J art direction library
+├── skills/article-to-art/SKILL.md      # Core workflow and links to on-demand references
 ├── README.md                # English (default)
 ├── README.zh-CN.md          # 简体中文
 ├── LICENSE                  # MIT
@@ -176,3 +176,9 @@ with no text inside the images. [Paste your article here]
 Made as an independent, reusable art-direction workflow for research and technical publishing. We generated all seven example illustrations with ChatGPT.
 
 Released under the **MIT License**. See [LICENSE](LICENSE).
+
+## ChatGPT / Codex adaptation
+
+The default for one standalone article is three independent finished images. Explicit count/style and prompt-only requests take precedence. For a coordinated series or bulk document, produce one image per requested placement by default. Use accurate diagram and editable-document tools for technical figures, not image generation. The full workflow is organized into a concise entrypoint and on-demand references.
+
+[SKILL.md](skills/article-to-art/SKILL.md) | [Art directions](skills/article-to-art/references/art-directions.md) | [Production](skills/article-to-art/references/production.md) | [Quality review](skills/article-to-art/references/quality-review.md)

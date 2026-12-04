@@ -122,27 +122,27 @@
 | **I** | 实体材料与印刷拼贴 | **J** | 双重视觉与空间隐喻 |
 
 
-对同一篇文章，默认从 A–J 中挑选至少三种**不同主风格**；每张图最多再引入一种辅助风格。详见 [`SKILL.md`](skills/a2a/SKILL.md)，其中包含完整风格库、提示词组装规则、约束条件和质量检查。
+对同一篇文章，默认从 A–J 中挑选至少三种**不同主风格**；每张图最多再引入一种辅助风格。详见 [`SKILL.md`](skills/article-to-art/SKILL.md)，其中包含核心流程及详细参考文件链接。
 
 ## 快速开始
 
 在支持 Agent Skills 的环境中安装（例如兼容的 Claude Code / Codex 工作流）：
 
 ```bash
-npx skills add stlin256/article-to-art
+npx skills add CberYellowstone/article-to-art
 ```
 
-也可以将仓库中的 `skills/a2a` 文件夹复制到所用 Agent 的 Skills 目录。
+也可以将仓库中的 `skills/article-to-art` 文件夹复制到所用 Agent 的 Skills 目录。
 
-安装后，在 Codex 中用 `$a2a` 调用：
+安装后，在 Codex 中用 `$article-to-art` 调用：
 
 ```text
-$a2a 给下面的文章配图。
+$article-to-art 给下面的文章配图。
 至少生成 3 张不同风格的独立 16:9 插图，图内不要文字。
 [粘贴文章]
 ```
 
-**直接出图需要 Agent 支持图像生成工具。** 如果环境没有绘图能力，Skill 会提供至少三套可执行的完整提示词，并明确说明没有实际生成图片。
+**直接出图需要 Agent 支持图像生成工具。** 如果环境没有绘图能力，Skill 会按请求数量提供可执行的完整提示词，并明确说明没有实际生成图片。
 
 ## 默认参数
 
@@ -161,7 +161,7 @@ $a2a 给下面的文章配图。
 
 ```text
 .
-├── skills/a2a/SKILL.md      # 完整 Skill 与 A–J 风格库
+├── skills/article-to-art/SKILL.md      # 核心流程及按需加载的参考文件
 ├── README.md                # 英文（默认）
 ├── README.zh-CN.md          # 简体中文
 ├── LICENSE                  # MIT
@@ -174,3 +174,9 @@ $a2a 给下面的文章配图。
 本项目是独立创作的科研与技术文章美术指导工作流。我们使用 ChatGPT 生成了本仓库中的七张示例插图。
 
 项目采用 **MIT License**，详见 [LICENSE](LICENSE)。
+
+## ChatGPT / Codex 适配规范
+
+独立文章配图默认提供三张不同风格的完整图片。用户指定数量、风格或仅需提示词时，按其要求交付；批量配图默认每个位置一张，保持系列风格一致。不使用生图工具代替精确技术图表或可编辑文档。
+
+[SKILL.md](skills/article-to-art/SKILL.md) | [A-J](skills/article-to-art/references/art-directions.md) | [Production](skills/article-to-art/references/production.md) | [QA](skills/article-to-art/references/quality-review.md)
